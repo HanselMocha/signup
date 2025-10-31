@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Log in</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <form action="login.php" method="post">
+            <h1>Login</h1>
+            <div class="input-box">
+                <i class='bx bxs-user'></i>
+                <input type="text" name="UserInput" placeholder="Username or Email" required>
+                <box-icon type='solid' name='user'></box-icon>
+            </div>
+            <div class="input-box">
+            <i class='bx bxs-lock-alt' id="togglePassword"></i>
+            <input type="password" name="Password" id="password" placeholder="Password" required>
+                <box-icon type='solid' name='lock-alt'></box-icon>
+            </div>
+            <button type="submit" class="btn">LOG IN</button>
+            <div class="register-link">
+                <p>Don't have an account? <a href="../signup/signup.html">Register Here</a></p>
+            </div>
+        </form>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

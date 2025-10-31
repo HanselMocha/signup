@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="signup.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Sign Up</title>
+</head>
+<body>
+
+<div class="kwkw">
+    <div class="wrapper">
+        <form action="signup.php" method="post">
+            <h1>SIGN UP</h1>
+            <div class="input-box">
+            <i class='bx bxs-user'></i>
+                <input type="text" placeholder="Username" required name="Username">
+            </div>  
+            <div class="input-box">
+            <i class='bx bxs-envelope'></i>
+            <input type="email" placeholder="Email" required name="Email">
+            </div>
+            <div class="input-box">
+              <i class="bx bxs-lock-alt" id="togglePassword"></i>
+               <input type="password" id="Password" name="Password" placeholder="Password" required>
+            </div>
+            <div class="input-box">
+                <i class="bx bxs-lock-alt" id="toggleConfirmPassword"></i>
+                <input type="password" id="ConfirmPassword" name="ConfirmPassword" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit" class="btn">SIGN UP</button>
+
+            <div class="register-link">
+                <p>Already have an account? <a href="../login/login.html">Log in here</a></p>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="signup.js"></script>
+</body>
+</html>

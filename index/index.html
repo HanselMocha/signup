@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Personal Website</title>
+</head>
+<body>
+    <div class="container">
+        <div class="intro">
+            <h1 class="fade-up">Hello, My Name is</h1>
+            <h1 class="fade-up">Vibal Jefferson G.</h1>
+            <h1 class="fade-up">Aspiring IT DEVELOPER</h1>
+            <a href="../resume/resume.html" class="hire fade-up">Hire me</a>
+        </div>
+
+        <div class="image-container">
+            <img src="../index/img/profile.jfif" alt="Your Photo" class="profile fade-right">
+        </div>
+    </div>
+
+    <section class="offer-section">
+        <h2 class="fade-up">What I Offer</h2>
+        <div class="offer-cards">
+            <a href="#" class="card" data-title="Web Development" data-text="I build responsive and modern websites using HTML, CSS, JavaScript, and PHP.">
+                <h3>💻 Web Development</h3>
+                <p>I build responsive websites.</p>
+            </a>
+            <a href="#" class="card" data-title="System Development" data-text="I design efficient IT systems and manage databases for small businesses.">
+                <h3>⚙️ System Development</h3>
+                <p>I design IT systems.</p>
+            </a>
+            <a href="#" class="card" data-title="Technical Support" data-text="I provide troubleshooting and maintenance for both software and hardware.">
+                <h3>🔒 Technical Support</h3>
+                <p>I provide support services.</p>
+            </a>
+            <a href="#" class="card" data-title="UI/UX Design" data-text="I create visually appealing and user-friendly interfaces for web applications.">
+                <h3>🎨 UI/UX Design</h3>
+                <p>I design interfaces.</p>
+            </a>
+            <a href="#" class="card" data-title="IT Consultation" data-text="I help businesses plan and implement modern IT solutions effectively.">
+                <h3>🧠 IT Consultation</h3>
+                <p>I provide IT consulting.</p>
+            </a>
+            <a href="#" class="card" data-title="Cloud Integration" data-text="I set up and manage cloud-based systems for better scalability and performance.">
+                <h3>☁️ Cloud Integration</h3>
+                <p>I do cloud integration.</p>
+            </a>
+        </div>
+    </section>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
